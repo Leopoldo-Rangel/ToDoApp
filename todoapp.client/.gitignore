@@ -1,0 +1,10 @@
+# Frontend-specific additions (root .gitignore covers common rules)
+
+# Storybook / other build outputs
+storybook-static/
+
+# Playwright / Cypress test artifacts
+test-results/
+playwright-report/
+cypress/videos/
+cypress/screenshots/

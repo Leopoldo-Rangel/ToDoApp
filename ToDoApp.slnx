@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="todoapp.client/todoapp.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="ToDoApp.Application/ToDoApp.Application.csproj" Id="462e1eba-b6e9-4ef1-a6a3-b2e7191ac7b4" />
+  <Project Path="ToDoApp.Domain/ToDoApp.Domain.csproj" Id="69a8de0b-bc83-4716-85cc-f1adb862031c" />
+  <Project Path="ToDoApp.Infrastructure/ToDoApp.Infrastructure.csproj" Id="4d6f1ec5-0cce-4727-8759-f5b7d9bebbab" />
+  <Project Path="ToDoApp.Server/ToDoApp.Server.csproj" />
+  <Project Path="ToDoApp.Tests/ToDoApp.Tests.csproj" />
+</Solution>
